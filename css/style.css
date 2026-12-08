@@ -1,0 +1,9 @@
+.Img { width: 200px; height: auto; }
+.left { float: left; margin: 0 15px 10px 0; }
+.right { float: right; margin: 0 0 10px 15px; }
+.inline-img { text-align: center; margin: 20px 0; }
+.inline-img img {
+    width: 250px; height: 210px; display: inline-block;
+    border-radius: 15px; box-shadow: 2px 3px 5p rgba(0, 0, 0, 0.5);
+    object-fit: cover; margin: 5px;
+}
